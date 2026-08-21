@@ -1,8 +1,13 @@
 # Spring Boot 3 + React (AG Grid) 데모
 
-> **최종 수정일:** 2026-06-29
+> **최종 수정일:** 2026-08-21
 
 로컬 개발/테스트용 풀스택 샘플 프로젝트입니다.
+
+## 최종 수정 내용 (2026-08-21)
+
+- **개발 환경** — Cloud Agent 개발 환경 설정 (Java 21 / Node 22 기반, install·terminals 구성)
+- **백엔드** — Unix용 Gradle Wrapper 스크립트(`backend/gradlew`) 추가 (Linux/macOS에서 `./gradlew bootRun` 실행 가능)
 
 ## 최종 수정 내용 (2026-06-29)
 
@@ -32,6 +37,7 @@ frontend/    React + TypeScript + AG Grid + react-router-dom (Vite, port 5173)
 
 ```bash
 cd backend
+./gradlew bootRun     # Linux / macOS
 gradlew.bat bootRun   # Windows
 ```
 
@@ -91,5 +97,6 @@ npm run dev
 
 | 날짜 | 내용 |
 |------|------|
+| 2026-08-21 | Cloud Agent 개발 환경 설정, Unix용 Gradle Wrapper(`backend/gradlew`) 추가 |
 | 2026-06-29 | 자재그룹 필드, 조회 조건(구분 LIKE·조회 버튼), 그룹 시드 데이터 |
 | 2026-06-29 | MegaMenu, 자재관리, 상품 CRUD 분리, 초기화 토스트 |
